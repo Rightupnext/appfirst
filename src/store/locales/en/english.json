@@ -1,0 +1,469 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About Us",
+    "advertisers": "Advertisers",
+    "publishers": "Publishers",
+    "dsp": "SmallScreen DSP",
+    "contact": "Contact",
+    "get_started": "Get Started"
+  },
+
+  "banner": {
+    "title": "NEW ERA OF MOBILE ADVERTISING",
+    "subtitle": "Reach | Acquire | Retain | Engage"
+  },
+
+  "hero": {
+    "menuLabel": "Open menu",
+    "phoneImageAlt": "Mobile app preview",
+    "titlePrefix": "WHERE PERFORMANCE  ",
+    "titleHighlight": "MEETS",
+    "titleSuffix": "PROGRAMMATIC!",
+    "description": "Programmatic-powered performance marketing platform dedicated to helping brands achieve measurable growth through data, technology, and intelligent media buying. By combining advanced programmatic capabilities with performance-driven strategies, we deliver campaigns optimized for outcomes—not just impressions. Our expertise lies in reaching the right audience at the right moment through automated, real-time advertising that drives customer acquisition, engagement, and long-term value."
+  },
+
+
+  "about": {
+    "title": "ABOUT US",
+    "heading_part1": "Powering",
+    "heading_part2": "Digital Growth",
+    "para": "APPUP is the leading mobile-first programmatic solution for branding and performance marketers. We provide a transparent platform powered by advanced technology, programmatic management features, and machine learning algorithms focused on achieving real business outcomes.",
+    "read_more": "Read More",
+    "satisfied_clients": "Satisfied Clients",
+    "media_partnerships": "Media Partnerships",
+    "solution_title": "Our Solutions are Tailored to Align with your Goals",
+    "solution_desc": "From expert marketers to innovative designers and developers, we are a diverse team of result-oriented professionals. Our success is measured by our clients' growth. We combine digital channels, technology, and creative strategies to maximize conversions.",
+    "ai_powered": "AI Powered"
+  },
+
+  "features": {
+    "subtitle": "Our Features",
+    "title_part1": "Technology That",
+    "title_part2": "Drives Growth",
+    "items": {
+      "user_acquisition": {
+        "title": "Mobile App User Acquisition",
+        "desc": "We provide centralized mobile app user acquisition services to help you launch your app into the performance marketing space and optimize your app growth strategy."
+      },
+      "reporting_system": {
+        "title": "Smart Reporting System",
+        "desc": "Advanced reporting tools provide complete visibility of your media spends across multiple channels with daily, weekly and monthly insights."
+      },
+      "tracking_system": {
+        "title": "Seamless Tracking System",
+        "desc": "Our technology connects with your app ecosystem to track every performance metric accurately with 99.9% reliability."
+      }
+    }
+  },
+
+  "services": {
+    "title": "OUR SERVICES",
+    "heading_part1": "Grow Faster With",
+    "heading_part2": "Digital Marketing",
+    "description": "We help businesses scale through performance marketing, branding, social media strategies and customer acquisition.",
+    "items": {
+      "user_acquisition": {
+        "title": "User Acquisition",
+        "desc": "Reach high-quality users through targeted campaigns and performance marketing."
+      },
+      "performance_marketing": {
+        "title": "Performance Marketing",
+        "desc": "Maximize ROI with data-driven campaigns across multiple channels."
+      },
+      "retargeting": {
+        "title": "Retargeting",
+        "desc": "Reconnect with visitors and increase conversions using remarketing."
+      },
+      "branding": {
+        "title": "Branding",
+        "desc": "Build memorable brands that customers recognize and trust."
+      },
+      "programmatic": {
+        "title": "Programmatic Advertising",
+        "desc": "Automate media buying with AI-powered targeting strategies."
+      },
+      "lead_generation": {
+        "title": "Lead Generation",
+        "desc": "Generate qualified leads that convert into loyal customers."
+      },
+      "smm": {
+        "title": "Social Media Marketing",
+        "desc": "Grow your audience across Facebook, Instagram and LinkedIn."
+      },
+      "influencer": {
+        "title": "Influencer Marketing",
+        "desc": "Partner with trusted creators to expand your brand reach."
+      }
+    }
+  },
+
+  "resultsdriven": {
+    "eyebrow": "Uniquely Digital",
+    "title1": "Results Driven",
+    "title2": "Digital Marketing Services",
+    "description": "Performance Launchpad delivers powerful multi-channel digital marketing solutions that connect brands with the right audience. We combine technology, insights, and creative strategies to maximize engagement, conversions, and business growth.",
+    "live_updates": "Live Updates",
+    "real_time": "Real time performance",
+    "success": "Success",
+    "notif1_name": "Clifford Halo",
+    "notif1_note": "Campaign message received",
+    "notif1_time": "2 hours ago",
+    "notif2_name": "Lottie Marsh",
+    "notif2_note": "Revenue increased",
+    "notif2_time": "3 hours ago",
+    "notif3_name": "BTC News",
+    "notif3_note": "+39.69% Growth",
+    "notif3_time": "3 hours ago"
+  },
+
+  "stats": {
+    "eyebrow": "Our Results",
+    "title1": "Numbers That",
+    "title2": "Growth Driven by Numbers!",
+    "description": "Our performance driven platform helps brands reach millions of users with measurable results, advanced tracking and scalable marketing solutions.",
+    "badge": "Performance Powered Platform",
+    "in_app_events": "Advertisers",
+    "avg_clicks": "Countries",
+    "traffic_increase": "Daily Conversions",
+    "media_sources": "Media Sources",
+    "media":"Daily impressions"
+  },
+
+
+  "process": {
+    "eyebrow": "Exceptional Monetisation",
+    "title": "Proven Process for Growing Your Business",
+    "description": "Performance Launchpad has an ample amount of offers for you to monetise your traffic. Easy conversions and quick feedback.",
+    "point1_title": "Premium Demand",
+    "point1_desc": "We test the offers and cherry-pick them for you to ensure that you always have a higher eCPM.",
+    "point2_title": "Unrivalled Support",
+    "point2_desc": "Our highly skilled team provides continuous support round the clock.",
+    "card_label": "You just earn",
+    "card_history": "See history",
+    "card_dismiss": "Dismiss"
+  },
+
+  "ecosystem": {
+    "eyebrow": "Fuel Your Journey",
+    "title1": "Choose Your",
+    "title2": "Performance Path",
+    "subtitle": "Take control of your advertising growth or maximize your revenue with powerful monetization solutions.",
+    "advertisers_title": "Advertisers",
+    "advertisers_desc": "The easy and risk-free way to acquire users for your mobile application.",
+    "advertisers_tagline": "No Program Setup Fees",
+    "adv_point1": "Get promoted by direct app publishers",
+    "adv_point2": "Pay only for qualified traffic",
+    "adv_point3": "Detailed statistics and analytics",
+    "adv_point4": "Fraud protection with advanced traffic analysis tools",
+    "publishers_title": "Publishers",
+    "publishers_desc": "The best way to monetize your ad spaces effectively.",
+    "publishers_tagline": "Exclusive Offers",
+    "pub_point1": "Premium campaigns & high converting offers",
+    "pub_point2": "Dedicated account managers",
+    "pub_point3": "Exclusive advertising verticals",
+    "pub_point4": "Multiple payment gateways"
+  },
+
+  "cta": {
+    "eyebrow": "Let's Work Together",
+    "title": "We help Mobile App Owners Acquire New Users",
+    "description": "Not just that, We also help you to increase revenue and scale your business.",
+    "button": "Contact Us"
+  },
+
+  "footer": {
+    "contacts_title": "Contacts",
+    "singapore": "Singapore",
+    "india": "India",
+    "USA": "USA",
+    "company_title": "Company",
+    "follow_us": "Follow Us",
+    "copyright": "All rights reserved."
+  },
+
+  "advertisement": {
+    "title": "Advertisers",
+    "step1": "DSP Traffic",
+    "step2": "Direct Media Buyers",
+    "step3": "Precise Targeting with Audience Segmentation",
+    "step4": "Real-Time Optimization",
+    "step5": "Brand Safety",
+    "card_desc": "Reach the right audience through intelligent mobile advertising and maximize campaign performance.",
+    "ctaTitle": "Get Started with Appup",
+    "para": "Gain the most from our expertise and take your mobile app strategy to the next level.",
+    "ctaButton": "Contact Us"
+  },
+
+  "publish": {
+    "title": "Publishers",
+    "subtitle": "Grow your revenue with premium advertisers, seamless integrations, transparent reporting and industry-leading payouts.",
+    "programmatic": {
+      "head": "Unique & Direct Offers",
+      "desc": "Access premium campaigns directly from trusted advertisers and maximize your earnings through exclusive offers."
+    },
+    "payouts": {
+      "head": "Best Payouts",
+      "desc": "Earn higher commissions with optimized affiliate partnerships and timely payments."
+    },
+    "reports": {
+      "head": "On-time Reports",
+      "desc": "Monitor your performance with real-time analytics and transparent reporting."
+    },
+    "integration": {
+      "head": "Seamless Integration",
+      "desc": "Integrate effortlessly with APIs, SDKs, and tracking solutions in minutes."
+    },
+    "exposure": {
+      "head": "Global Exposure",
+      "desc": "Expand your reach worldwide and connect with premium advertisers across industries."
+    },
+    "rate": {
+      "head": "High Fill Rate",
+      "desc": "Increase inventory utilization with intelligent campaign optimization and better fill rates."
+    },
+    "supports": {
+      "head": "24/7 Support",
+      "desc": "Our dedicated team is available around the clock to assist you with any queries."
+    },
+    "payment": {
+      "head": "Timely Payments",
+      "desc": "Receive your earnings on time, every time, with multiple secure payment options."
+    },
+    "stable": {
+      "head": "Stable Offers",
+      "desc": "We provide direct offers with stable budget. We work only with direct advertisers."
+    },
+    "timely": {
+      "head": "Timely Payments",
+      "desc": "Our team aimed at timely payments only. Fast payments helps partners generate more traffic."
+    },
+    "fast": {
+      "head": "Fast Integration",
+      "desc": "Educated managers will easily onboard any publisher. 30 minutes for integration? Easy!"
+    },
+    "support": {
+      "head": "Live Support",
+      "desc": "Our managers always ready to help you. Our support team replies within a short time."
+    }
+  },
+
+  "smartcta": {
+    "title1": "Power Your Growth ",
+    "title2": "with AppFirst",
+    "description": "Leverage Our Expertise. Elevate Your Monetization Strategy!",
+    "primary_button": "Contact",
+    "circle_title": "Let's Build Together",
+    "circle_description": "From prototype to full-scale production, our team is ready to support your next project."
+},
+
+  "growthbanner": {
+    "badge": "Performance Marketing Platform",
+    "title1": "Scale Your",
+    "title2": "Mobile Growth",
+    "title3": "Faster",
+    "description": "Connect with millions of users using intelligent targeting, AI powered optimization and transparent advertising solutions.",
+    "stat1": "Users",
+    "stat2": "Targeting",
+    "stat3": "Growth"
+  },
+"contact": {
+  "badge": "Contact Us",
+  "title1": "Reach Out",
+  "title2": "To Us",
+  "description": "If you have any questions, partnership inquiries, or need assistance, our team is here to help. We'd love to hear from you.",
+
+  "phone_title": "Phone",
+  "phone": "+91 9108021102",
+
+  "email_title": "Email",
+  "email": "contact@appfirst.ai",
+
+  "address_title": "Office",
+  "address": "Chennai, Tamil Nadu, India",
+
+  "follow": "Follow Us",
+
+  "form_badge": "Say Hi",
+  "form_title": "Drop Us a Line",
+
+  "name": "Your Name",
+  "email_placeholder": "Your Email",
+  "phone_placeholder": "Your Phone Number",
+  "company": "Company Name",
+  "message": "Your Message",
+
+  "button": "Send Message",
+
+  "privacy": "By clicking Send Message, you agree to our Privacy Policy and Terms & Conditions."
+},
+"contactcard": {
+    "card_title": "Contact Card",
+
+    "email_label": "Email",
+    "email": "hello@yourcompany.com",
+
+    "phone_label": "Phone",
+    "phone": "+91 98765 43210",
+
+    "office_label": "Office",
+    "office": "Coimbatore, Tamil Nadu, India"
+  },
+  "offices": {
+    "title": "Our Offices",
+
+    "singapore": {
+      "title": "Singapore",
+      "address1": "108 Circular Road",
+      "address2": "Singapore - 049422",
+      "address3": ""
+    },
+
+    "india": {
+      "title": "India",
+      "address1": "A101, DSR White Waters",
+      "address2": "Sarjapura Road",
+      "address3": "Bengaluru - 560035",
+      "address4": "Karnataka",
+      "address5": "India"
+    },
+
+    "usa": {
+      "title": "USA",
+      "address1": "2514, 85th Drive",
+      "address2": "Northeast Unit W4",
+      "address3": "Lake Stevens",
+      "address4": "WA - 98258"
+    }
+  },
+
+  "hawkview": {
+    "title": "SmallScreen DSP",
+    "subtitle": "Powering Every Mobile Moment",
+    "tag": "DSP by APPFIRST",
+
+    "badge": "Programmatic Advertising Platform",
+
+    "heading1": "Use a Robust AdTech Stack to Win Leads",
+    "heading2": "SmallScreen DSP",
+
+    "description": "Utilize auto-optimization algorithms and detailed campaign configurations to hit your clients target KPIs consistently.",
+
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+
+    "stats1": "Campaign Optimization Accuracy",
+    "stats2": "Monthly Ad Requests",
+    "stats3": "Real-Time Analytics",
+
+    "statValue1": "98%",
+    "statValue2": "50M+",
+    "statValue3": "24/7"
+  
+},
+  "features": {
+    "eyebrow": "Our Features",
+    "heading": "Smart Features Better Results",
+    "items": [
+      {
+        "title": "Advanced Mobile Marketing",
+        "description": "Reach the right audience with powerful mobile marketing solutions designed to maximize engagement and drive measurable business growth."
+      },
+      {
+        "title": "Data-Driven Performance",
+        "description": "Leverage intelligent data and advanced analytics to optimize campaigns, improve performance, and achieve better results."
+      },
+      {
+        "title": "Programmatic Advertising",
+        "description": "Connect with your target audience at scale through smart programmatic advertising powered by real-time bidding and intelligent optimization."
+      },
+      {
+        "title": "Global Audience Reach",
+        "description": "Expand your brand presence and connect with audiences across multiple markets through a scalable global advertising ecosystem."
+      },
+      {
+        "title": "Real-Time Optimization",
+        "description": "Continuously optimize your campaigns with real-time insights, intelligent targeting, and performance-driven technology."
+      },
+      {
+        "title": "Customize and Integrate via API",
+        "description": "Seamlessly integrate powerful advertising solutions into your existing systems with flexible APIs built for scalable and customized experiences."
+      }
+    ]
+  },
+
+
+  "partners": {
+    "badge": "Supply Partners",
+    "heading": "Connect to 100+ Premium Supply Sources Right Away",
+    "description": "Our RTB team will ensure your swift connection to quality traffic sources. Alternatively, sign with the supply providers directly and save on a margin."
+  },
+
+  "premiumFeatures": {
+    "items": [
+      {
+        "title": "All-Device Ad Presence",
+        "description": "Expand your ad reach across platforms: desktop, mobile, in-app, and CTV."
+      },
+      {
+        "title": "Niche Audience Engagement",
+        "description": "Target niche markets like CBD, healthcare, iGaming, crypto, and others."
+      },
+      {
+        "title": "Direct Contracts with SSPs",
+        "description": "Connect with custom SSPs effortlessly, giving you full control over ad spend."
+      },
+      {
+        "title": "Instant Impact with Pop & Push",
+        "description": "Use CPC bidding to pay for guaranteed attention and spur prompt action."
+      }
+    ]
+  },
+  
+  "features": {
+    "eyebrow": "Our Features",
+    "heading": "Smart Features Better Results",
+
+    "items": [
+      {
+        "title": "Walk Toward Your Goals Faster",
+        "description": "Easily find and activate premium users across bidding, native, offer wall, and other advertising formats with trusted fraud protection."
+      },
+      {
+        "title": "Bid Smart, Not High",
+        "description": "Pay only what is needed to win premium traffic. Optimize your bids intelligently and maximize campaign performance while reducing costs."
+      },
+      {
+        "title": "Engage with Pay-Per-Click",
+        "description": "Attract high-quality leads using CPC bidding. Reach users with strong purchase intent while maintaining complete control over your advertising budget."
+      },
+      {
+        "title": "Boost Mobile App Installs",
+        "description": "Increase app downloads with optimized campaigns designed to deliver quality users, better engagement, and higher conversion rates."
+      },
+      {
+        "title": "Generate Real-Time Reports",
+        "description": "Monitor campaign performance with real-time reporting, detailed analytics, and actionable insights to maximize your advertising ROI."
+      },
+      {
+        "title": "Customize and Integrate via API",
+        "description": "Integrate seamlessly with your existing platform using flexible APIs that support automation, customization, and scalable business growth."
+      }
+    ]
+  },
+
+  "measurement": {
+    "badge": "Trusted Attribution Platforms",
+    "heading1": "Our",
+    "heading2": "Measurement",
+    "heading3": "Partners",
+    "description": "Integrating with the world's leading mobile measurement partners to deliver accurate attribution, analytics, and campaign performance."
+  }
+}
+
+
+
+
+
+  
+  

@@ -1,0 +1,502 @@
+{
+  "navbar": {
+    "home": "首页",
+    "about": "关于我们",
+    "advertisers": "广告商",
+    "publishers": "发布商",
+    "dsp": "小屏 DSP",
+    "contact": "联系我们",
+    "get_started": "开始使用"
+  },
+
+  "banner": {
+    "title": "移动广告新时代",
+    "subtitle": "触达 | 获取 | 保持 | 参与"
+  },
+
+  "about": {
+    "title": "关于我们",
+    "heading_part1": "赋能",
+    "heading_part2": "数字增长",
+    "para": "APPUP 是领先的移动优先程序化解决方案，面向品牌和绩效营销人员。我们致力于满足营销人员的需求，提供一个完全透明的平台，该平台基于强大的技术、丰富的程序化管理功能和强大的机器学习算法，专注于实现真正的成果。",
+    "read_more": "了解更多",
+    "satisfied_clients": "满意客户",
+    "media_partnerships": "媒体合作伙伴",
+    "solution_title": "我们的解决方案量身定制，助您实现目标",
+    "solution_desc": "从专业营销人员到创新设计师和开发者，我们是一支多元化的注重结果的专业团队。我们的成功以客户的增长来衡量。我们结合数字渠道、技术和创意策略，实现最大化的转化。",
+    "ai_powered": "人工智能驱动"
+  },
+
+  "features": {
+    "badge": "我们的功能",
+    "heading": "智能功能，更佳效果",
+
+    "items": [
+      {
+        "title": "更快实现您的营销目标",
+        "description": "轻松获取并激活优质用户，支持竞价广告、原生广告、Offer Wall 及其他广告形式，并提供可靠的反欺诈保护。"
+      },
+      {
+        "title": "智能竞价，而非高价竞争",
+        "description": "仅支付获取优质流量所需的合理成本，通过智能竞价优化，提高广告活动表现，同时有效降低广告支出。"
+      },
+      {
+        "title": "按点击付费，高效获取客户",
+        "description": "采用 CPC（按点击付费）模式吸引高质量潜在客户，精准触达高意向用户，并全面掌控广告预算。"
+      },
+      {
+        "title": "提升移动应用安装量",
+        "description": "通过优化广告活动提升应用安装量，吸引高质量用户，提高用户参与度和整体转化率。"
+      },
+      {
+        "title": "生成实时数据报告",
+        "description": "通过实时数据报告和详细分析监控广告活动表现，帮助您发现机会并持续提升广告投资回报率。"
+      },
+      {
+        "title": "通过 API 定制与集成",
+        "description": "利用灵活的 API 与现有系统无缝集成，支持自动化流程、个性化定制以及业务的持续扩展。"
+      }
+    ]
+  },
+
+  "services": {
+    "title": "我们的服务",
+    "heading_part1": "借助数字营销",
+    "heading_part2": "加速增长",
+    "description": "我们通过效果营销、品牌推广、社交媒体策略和客户获取帮助企业实现规模增长。",
+    "items": {
+      "user_acquisition": {
+        "title": "用户获取",
+        "desc": "通过精准广告活动和效果营销触达高质量用户。"
+      },
+      "performance_marketing": {
+        "title": "效果营销",
+        "desc": "通过数据驱动的跨渠道广告活动最大化投资回报率。"
+      },
+      "retargeting": {
+        "title": "再营销",
+        "desc": "通过再营销重新触达访客并提高转化率。"
+      },
+      "branding": {
+        "title": "品牌推广",
+        "desc": "打造客户认可和信赖的令人难忘的品牌。"
+      },
+      "programmatic": {
+        "title": "程序化广告",
+        "desc": "通过人工智能驱动的定向策略实现媒体购买自动化。"
+      },
+      "lead_generation": {
+        "title": "线索生成",
+        "desc": "生成能够转化为忠实客户的高质量线索。"
+      },
+      "smm": {
+        "title": "社交媒体营销",
+        "desc": "在 Facebook、Instagram 和 LinkedIn 上扩大您的受众群体。"
+      },
+      "influencer": {
+        "title": "影响者营销",
+        "desc": "与可信赖的创作者合作，扩大您的品牌影响力。"
+      }
+    }
+  },
+
+ "resultsdriven": {
+  "eyebrow": "独特的数字化",
+  "title1": "以成果为导向",
+  "title2": "数字营销服务",
+  "description": "Performance Launchpad 提供强大的多渠道数字营销解决方案，将品牌与目标受众精准连接。我们结合先进技术、数据洞察和创意策略，帮助企业提升用户参与度、提高转化率，并实现持续业务增长。",
+
+  "live_updates": "实时动态",
+  "real_time": "实时绩效",
+
+  "success": "成功",
+
+  "notif1_name": "Clifford Halo",
+  "notif1_note": "已收到营销活动消息",
+  "notif1_time": "2 小时前",
+
+  "notif2_name": "Lottie Marsh",
+  "notif2_note": "收入增长",
+  "notif2_time": "3 小时前",
+
+  "notif3_name": "BTC 新闻",
+  "notif3_note": "增长 +39.69%",
+  "notif3_time": "3 小时前"
+},
+
+  "stats": {
+    "eyebrow": "我们的成果",
+    "title1": "数据见证",
+    "title2": "以数据驱动增长！",
+    "description": "我们的效果驱动型平台帮助品牌触达数百万用户，通过可衡量的成果、先进的追踪技术和可扩展的营销解决方案，实现持续增长。",
+    "badge": "效果驱动平台",
+    "in_app_events": "广告主",
+    "avg_clicks": "国家",
+    "traffic_increase": "每日转化",
+    "media_sources": "媒体来源",
+    "media": "每日展示量"
+  },
+  "process": {
+    "eyebrow": "卓越变现",
+    "title": "推动业务增长的验证流程",
+    "description": "Performance Launchpad 为您提供丰富的流量变现机会。轻松转化，快速反馈。",
+    "point1_title": "优质需求",
+    "point1_desc": "我们测试并精心筛选报价，确保您始终获得更高的 eCPM。",
+    "point2_title": "无与伦比的支持",
+    "point2_desc": "我们高度专业的团队提供全天候持续支持。",
+    "card_label": "您刚刚获得",
+    "card_history": "查看历史",
+    "card_dismiss": "关闭"
+  },
+
+  "ecosystem": {
+    "eyebrow": "助力您的旅程",
+    "title1": "选择您的",
+    "title2": "绩效路径",
+    "subtitle": "掌控您的广告增长或通过强大的变现解决方案最大化收入。",
+    "advertisers_title": "广告商",
+    "advertisers_desc": "为您的移动应用获取用户的简单且无风险方式。",
+    "advertisers_tagline": "无程序设置费",
+    "adv_point1": "获得直接应用发布商的推广",
+    "adv_point2": "只为合格流量付费",
+    "adv_point3": "详细统计数据和分析",
+    "adv_point4": "通过先进流量分析工具进行欺诈保护",
+    "publishers_title": "发布商",
+    "publishers_desc": "有效变现广告空间的最佳方式。",
+    "publishers_tagline": "独家优惠",
+    "pub_point1": "优质广告活动和高转化率优惠",
+    "pub_point2": "专属客户经理",
+    "pub_point3": "独家广告垂直领域",
+    "pub_point4": "多种支付网关"
+  },
+
+  "cta": {
+    "eyebrow": "携手合作",
+    "title": "我们帮助移动应用所有者获取新用户",
+    "description": "不仅如此，我们还帮助您增加收入并扩展业务。",
+    "button": "联系我们"
+  },
+
+  "footer": {
+    "contacts_title": "联系我们",
+    "singapore": "新加坡",
+    "india": "印度",
+    "USA": "美国",
+    "company_title": "公司",
+    "follow_us": "关注我们",
+    "copyright": "版权所有。"
+  },
+
+  "advertisement": {
+    "title": "广告商",
+    "step1": "DSP 流量",
+    "step2": "直接媒体买家",
+    "step3": "基于受众细分的精准定位",
+    "step4": "实时优化",
+    "step5": "品牌安全",
+    "card_desc": "通过智能移动广告触达合适受众，最大化广告活动效果。",
+    "ctaTitle": "开始使用 Appup",
+    "para": "充分利用我们的专业知识，将您的移动应用策略提升到新的水平。",
+    "ctaButton": "联系我们"
+  },
+
+  "publish": {
+    "title": "发布商",
+    "subtitle": "通过优质广告商、无缝集成、透明报告和行业领先的支出增加您的收入。",
+    "programmatic": {
+      "head": "独特且直接的广告投放",
+      "desc": "直接从可信赖的广告商处获取优质广告活动，并通过独家优惠最大化您的收益。"
+    },
+    "payouts": {
+      "head": "最优支出",
+      "desc": "通过优化的联盟合作伙伴关系和及时付款赚取更高佣金。"
+    },
+    "reports": {
+      "head": "及时透明的报告",
+      "desc": "通过实时分析和透明报告监控您的绩效。"
+    },
+    "integration": {
+      "head": "无缝集成",
+      "desc": "在几分钟内轻松与 API、SDK 和追踪解决方案集成。"
+    },
+    "exposure": {
+      "head": "全球曝光",
+      "desc": "扩大您的全球影响力，与各行业的优质广告商建立联系。"
+    },
+    "rate": {
+      "head": "高填充率",
+      "desc": "通过智能广告活动优化和更好的填充率提高库存利用率。"
+    },
+    "supports": {
+      "head": "7x24小时支持",
+      "desc": "我们的专业团队全天候为您提供任何问题的协助。"
+    },
+    "payment": {
+      "head": "及时付款",
+      "desc": "每次都准时收到您的收益，支持多种安全支付方式。"
+    },
+    "stable": {
+      "head": "稳定的报价",
+      "desc": "我们提供预算稳定的直接报价。我们只与直接广告商合作。"
+    },
+    "timely": {
+      "head": "及时付款",
+      "desc": "我们的团队专注于及时付款。快速付款帮助合作伙伴创造更多流量。"
+    },
+    "fast": {
+      "head": "快速集成",
+      "desc": "经验丰富的经理可轻松引导任何发布商。30分钟即可完成集成？简单！"
+    },
+    "support": {
+      "head": "实时支持",
+      "desc": "我们的经理随时准备为您提供帮助。我们的支持团队会在短时间内回复。"
+    }
+  },
+
+  "smartcta": {
+    "title1": "助力您的增长",
+    "title2": "与 AppFirst 携手",
+    "description": "借助我们的专业经验，提升您的变现策略！",
+    "primary_button": "联系我们",
+    "circle_title": "让我们共同打造",
+    "circle_description": "从原型设计到全面规模化生产，我们的团队随时准备支持您的下一个项目。"
+  },
+
+  "growthbanner": {
+    "badge": "效果营销平台",
+    "title1": "扩展您的",
+    "title2": "移动增长",
+    "title3": "更快速",
+    "description": "通过智能定向、人工智能驱动的优化和透明广告解决方案与数百万用户建立联系。",
+    "stat1": "用户",
+    "stat2": "精准定向",
+    "stat3": "增长"
+  },
+"contact": {
+  "badge": "联系我们",
+  "title1": "欢迎与我们",
+  "title2": "取得联系",
+  "description": "如果您有任何疑问、合作咨询或需要帮助，我们的团队随时为您提供支持。期待您的来信！",
+
+  "phone_title": "电话",
+  "phone": "+91 99999 611925",
+
+  "email_title": "电子邮箱",
+  "email": "hello@appfirst",
+
+  "address_title": "办公地址",
+  "address": "印度·泰米尔纳德邦·金奈",
+
+  "follow": "关注我们",
+
+  "form_badge": "欢迎咨询",
+  "form_title": "给我们留言",
+
+  "name": "您的姓名",
+  "email_placeholder": "您的电子邮箱",
+  "phone_placeholder": "您的电话号码",
+  "company": "公司名称",
+  "message": "请输入您的留言",
+
+  "button": "发送消息",
+
+  "privacy": "点击“发送消息”即表示您同意我们的《隐私政策》和《条款与条件》。"
+},
+"contactcard": {
+    "card_title": "聯絡卡",
+
+    "email_label": "電子郵件",
+    "email": "hello@yourcompany.com",
+
+    "phone_label": "電話",
+    "phone": "+91 98765 43210",
+
+    "office_label": "辦公室",
+    "office": "印度 泰米爾納德邦 哥印拜陀"
+  },
+ 
+  "offices": {
+    "title": "我们的办公室",
+
+    "singapore": {
+      "title": "新加坡",
+      "address1": "108 Circular Road",
+      "address2": "新加坡 - 049422",
+      "address3": ""
+    },
+
+    "india": {
+      "title": "印度",
+      "address1": "A101, DSR White Waters",
+      "address2": "Sarjapura Road",
+      "address3": "Bengaluru - 560035",
+      "address4": "Karnataka",
+      "address5": "India"
+    },
+
+    "usa": {
+      "title": "美国",
+      "address1": "2514, 85th Drive",
+      "address2": "Northeast Unit W4",
+      "address3": "Lake Stevens",
+      "address4": "WA 98258"
+    }
+  },
+
+"hawkview": {
+  "title": "小屏DSP",
+  "subtitle": "赋能每一个移动时刻",
+  "tag": "APPFIRST旗下DSP",
+
+  "badge": "程序化广告平台",
+
+  "heading1": "利用强大的广告技术栈赢得潜在客户",
+  "heading2": "小屏DSP",
+
+  "description": "利用自动优化算法和详细的广告活动配置，持续实现客户的目标KPI。",
+
+  "getStarted": "立即开始",
+  "learnMore": "了解更多",
+
+  "stats1": "广告活动优化准确率",
+  "stats2": "每月广告请求量",
+  "stats3": "实时数据分析",
+
+  "statValue1": "98%",
+  "statValue2": "5000万+",
+  "statValue3": "全天候 24/7"
+},
+  "features": {
+    "eyebrow": "我们的功能",
+    "heading": "智能功能带来更佳成果",
+    "items": [
+      {
+        "title": "先进的移动营销",
+        "description": "通过强大的移动营销解决方案精准触达目标受众，提升用户参与度，并推动可衡量的业务增长。"
+      },
+      {
+        "title": "数据驱动的效果",
+        "description": "利用智能数据和先进的分析技术优化营销活动、提升广告表现，并实现更出色的营销成果。"
+      },
+      {
+        "title": "程序化广告",
+        "description": "通过实时竞价和智能优化技术，以规模化的方式精准触达目标受众，提升广告投放效果。"
+      },
+      {
+        "title": "全球受众覆盖",
+        "description": "通过可扩展的全球广告生态系统拓展品牌影响力，并连接来自不同市场的目标受众。"
+      },
+      {
+        "title": "实时优化",
+        "description": "借助实时数据洞察、智能定向和效果驱动技术，持续优化营销活动并提升广告表现。"
+      },
+      {
+        "title": "通过 API 定制与集成",
+        "description": "通过灵活且可扩展的 API，将强大的广告解决方案无缝集成到现有系统中，打造定制化的广告体验。"
+      }
+    ]
+  },
+
+
+  "partners": {
+    "badge": "供应合作伙伴",
+    "heading": "立即连接 100+ 优质流量供应商",
+    "description": "我们的 RTB 团队将帮助您快速接入优质流量来源。您也可以直接与供应商合作，以降低成本并提高收益。"
+  
+},
+  "premiumFeatures": {
+    "items": [
+      {
+        "title": "全设备广告覆盖",
+        "description": "将广告覆盖扩展至桌面端、移动端、应用内及联网电视（CTV）。"
+      },
+      {
+        "title": "精准触达细分受众",
+        "description": "覆盖医疗、CBD、iGaming、加密货币等细分市场。"
+      },
+      {
+        "title": "与 SSP 直接合作",
+        "description": "轻松连接定制 SSP，全面掌控广告投放与预算。"
+      },
+      {
+        "title": "Pop 与 Push 即时营销",
+        "description": "采用 CPC 出价模式，以更低成本获得高质量用户关注并提升转化。"
+      }
+    ]
+  },
+  
+  "featuress": {
+    "subtitle": "我们的功能",
+    "title_part1": "驱动增长的",
+    "title_part2": "先进技术",
+    "items": {
+      "user_acquisition": {
+        "title": "移动应用用户获取",
+        "desc": "我们提供一站式移动应用用户获取服务，帮助您的应用快速进入效果营销市场，并持续优化应用增长策略。"
+      },
+      "reporting_system": {
+        "title": "智能报告系统",
+        "desc": "先进的数据报告工具，可全面展示您在多个广告渠道的投放表现，并提供每日、每周及每月的详细分析。"
+      },
+      "tracking_system": {
+        "title": "无缝追踪系统",
+        "desc": "我们的技术可与您的应用生态系统无缝集成，精准追踪每一项关键绩效指标，可靠性高达 99.9%。"
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "我们的功能",
+    "heading": "智能功能，卓越效果",
+
+    "items": [
+      {
+        "title": "更快实现您的营销目标",
+        "description": "轻松获取并激活优质用户，支持竞价广告、原生广告、Offer Wall 等多种广告形式，并提供可靠的反欺诈保护。"
+      },
+      {
+        "title": "智能竞价，而非高价竞争",
+        "description": "仅支付赢得优质流量所需的合理价格，通过智能竞价优化，提高广告投放效率，同时降低广告成本。"
+      },
+      {
+        "title": "按点击付费，高效获取客户",
+        "description": "采用 CPC（按点击付费）模式吸引高质量潜在客户，精准触达高意向用户，并有效控制广告预算。"
+      },
+      {
+        "title": "提升移动应用安装量",
+        "description": "通过优化广告活动提高应用安装量，吸引高质量用户，提升用户参与度和转化率。"
+      },
+      {
+        "title": "生成实时数据报告",
+        "description": "实时监控广告活动表现，查看详细分析与关键指标，帮助您持续优化广告投资回报率。"
+      },
+      {
+        "title": "通过 API 定制与集成",
+        "description": "利用灵活的 API 与现有系统无缝集成，支持自动化流程、定制功能以及业务持续扩展。"
+      }
+    ]
+  },
+  "hero": {
+  "menuLabel": "打开菜单",
+  "phoneImageAlt": "移动应用预览",
+  "titlePrefix": "让效果营销",
+  "titleHighlight": "遇见",
+  "titleSuffix": "程序化广告！",
+  "description": "以程序化技术驱动的效果营销平台，致力于通过数据、技术和智能媒体购买，帮助品牌实现可衡量的增长。我们将先进的程序化广告能力与以效果为导向的策略相结合，打造以实际成果为核心，而不仅仅关注曝光量的营销活动。我们擅长通过自动化、实时广告技术，在正确的时间触达正确的受众，从而推动客户获取、用户参与和长期价值增长。"
+},
+  "measurement": {
+    "badge": "值得信赖的归因平台",
+    "heading1": "我们的",
+    "heading2": "归因衡量",
+    "heading3": "合作伙伴",
+    "description": "与全球领先的移动归因合作伙伴集成，为您提供精准的归因分析、数据洞察和卓越的营销活动表现。"
+  }
+}
+
+
+
+
+
+
+
+
+
